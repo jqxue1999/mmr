@@ -1,0 +1,11 @@
+[project]
+name = "mmr"
+version = "0.1.0"
+description = "Multi-turn LLM Routing - Motivation Experiment"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "datasets>=4.5.0",
+    "vllm>=0.15.0",
+]
