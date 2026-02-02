@@ -14,3 +14,11 @@ data/
 
 # Slurm logs
 logs/
+
+# vLLM logs
+vllm_*.log
+
+# Intermediate/generated docs (not part of source)
+CLEANUP_SUMMARY.md
+FILE_ORGANIZATION.md
+MODEL_STATUS.md
